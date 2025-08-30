@@ -1,0 +1,83 @@
+#belum ada intercept + menu dashboard (Directory)
+*
+Test Case Login
+Visit Halaman Login
+Cek Ada Tulisan Login
+
+Percabangan 1:
+Cek Label "Username"
+Isi Inputan Username Dengan Benar
+Cek Label "Password"
+Isi Inputan Password Dengan Benar
+Cek Tombol Tulisan Login
+Tekan Tombol Login
+
+Percabangan 2:
+Cek Label "Username"
+Isi Inputan Username Dengan Salah
+Cek Label "Password"
+Isi Inputan Password Dengan Benar
+Cek Tombol Tulisan "Login"
+Tekan Tombol Login
+Cek Notifikasi Error "Invalid credentials"
+
+Percabangan 2:
+Cek Label "Username"
+Isi Inputan Username Dengan Benar
+Cek Label "Password"
+Isi Inputan Password Dengan Salah
+Cek Tombol Tulisan "Login"
+Tekan Tombol Login
+Cek Notifikasi Error "Invalid credentials"
+*
+
+------------------------------------------
+
+*
+Test Case Forgot Password
+Visit Halaman Login
+Cek Ada "Tulisan Login"
+Cek Label "Username"
+Cek Label "Password"
+Cek Tombol Tulisan "Login"
+Cek Tulisan "Forgot your password?"
+Klik "Forgot Your Password?"
+Pindah Halaman Ke https://opensource-demo.orangehrmlive.com/web/index.php/auth/requestPasswordResetCode
+Cek Tulisan "Reset Password"
+Cek Tulisan "Please enter your username to identify your account to reset your password"
+Cek Label "Username"
+Isi Inputan username
+
+Percabangan 1:
+Cek Tombol Tulisan "Reset Password"
+
+Percabangan 2:
+Cek Tombol Tulisan "Cancel"
+Cek Kembali Ke Halaman Login
+*
+
+------------------------------------------
+
+*
+Dashboard
+
+Percabangan 1:
+Cek Label "Username"
+Isi Inputan Username Dengan Benar
+Cek Label "Password"
+Isi Inputan Password Dengan Benar
+Cek Tombol Tulisan Login
+Tekan Tombol Login
+Mengarah ke url ke https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+
+
+------------------------------------------
+*
+Logout
+
+Percabangan 1:
+Klik class "profile picture"
+Cek class "profile picture"
+Klik class "Logout"
+Mengarah ke url ke https://opensource-demo.orangehrmlive.com/web/index.php/auth/login 
+
